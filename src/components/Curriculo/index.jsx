@@ -76,11 +76,11 @@ const Curriculo = () => {
                     <div data-aos="fade-right">
                          <h2>{t("curriculo.MyEducation")}</h2>
                          <CardsCurriculo>
-                              <BoxInformacoes title={t("curriculo.BachelorComputer")} subtitle="Uniderp, Campo Grande - MS / 2023 - 2026">
+                              <BoxInformacoes title={t("curriculo.BachelorComputer")} subtitle="Uniderp, Campo Grande - MS / 02/2023 - 12/2026">
                                    {t("curriculo.DescricaoFaculdade")}
                               </BoxInformacoes>
 
-                              <BoxInformacoes title="IT technician" subtitle="IFMT, Primavera Do Leste - MT / 2023 - 2026">
+                              <BoxInformacoes title={t("curriculo.IT technician")} subtitle="IFMT, Primavera do Leste - MT / 02/2020 - 12/2022">
                                    {t("curriculo.DescricaoTecnico")} 
                               </BoxInformacoes>
 
@@ -90,11 +90,11 @@ const Curriculo = () => {
                     <div data-aos="fade-left">
                          <h2>{t("curriculo.MyExperience")}</h2>
                          <CardsCurriculo>
-                              <BoxInformacoes data-aos="fade-left" title={t("curriculo.JúniorDeveloperDotNet")} subtitle="Ei Soluções Inteligentes, Campo Grande - MS / 02/2025 -">
+                              <BoxInformacoes data-aos="fade-left" title={t("curriculo.JúniorDeveloperDotNet")} subtitle="Ei Soluções Inteligentes, Campo Grande - MS / 02/2025 - Atual">
                                    {t("curriculo.DescricaoJuniorEiSolucoes")}
                               </BoxInformacoes>
                               
-                              <BoxInformacoes data-aos="fade-left" title={t("curriculo.TraineeDeveloper")} subtitle="Genesis Marketing e Desenvolvimento, Campo Grande - MS / 10/2024 - 02/2025">
+                              <BoxInformacoes data-aos="fade-left" title={t("curriculo.TraineeDeveloper")} subtitle="Genesis Desenvolvimento, Campo Grande - MS / 10/2024 - 02/2025">
                                    {t("curriculo.DescricaoTrainee")}
                               </BoxInformacoes>
 
@@ -109,7 +109,7 @@ const Curriculo = () => {
 
 
                <div style={{textAlign: 'center', paddingBottom: '20px'}}>
-                    <a href="/public/Curriculo-MaiconTomasi.pdf" download>
+                    <a href="/Curriculo-MaiconTomasi.pdf" download>
                          <BotaoEstilizado>{t("curriculo.DownloadCV")}</BotaoEstilizado>
                     </a>
                </div>

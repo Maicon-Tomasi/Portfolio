@@ -100,7 +100,7 @@ const SobreMim = () => {
 
         <div data-aos="zoom-in">
           <DivExperiencia>
-            <SpanNumero>01</SpanNumero>
+            <SpanNumero>02+</SpanNumero>
             <SpanAnosExperiencia dangerouslySetInnerHTML={{ __html: t("aboutMe.yearsExperience") }} />
           </DivExperiencia>
         </div>

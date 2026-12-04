@@ -1,28 +1,28 @@
 {
-    "developer": "HI, I'M A DEVELOPER",
-    "location": "Based in Campo Grande - MS, Brazil",
-    "button": "View My Works",
-    "informacoes": {
-      "name": "Name:",
-      "email": "Email:",
-      "birthdate": "Birthdate:",
-      "location": "I reside in:"
-    },
-    "spanValues": {
-      "name": "Maicon W. S. Tomasi",
-      "email": "maiconwstomasi@gmail.com",
-      "birthdate": "07/22/2005",
-      "location": "Campo Grande, MS"
-    },
-    "aboutMe": {
+  "developer": "HI, I'M A DEVELOPER",
+  "location": "Based in Campo Grande - MS, Brazil",
+  "button": "View My Works",
+  "informacoes": {
+    "name": "Name:",
+    "email": "Email:",
+    "birthdate": "Birthdate:",
+    "location": "I reside in:"
+  },
+  "spanValues": {
+    "name": "Maicon W. S. Tomasi",
+    "email": "maiconwstomasi@gmail.com",
+    "birthdate": "07/22/2005",
+    "location": "Campo Grande, MS"
+  },
+  "aboutMe": {
     "title": "About Me",
     "subtitle": "Know more about me",
     "introduction": "Hi, I'm <span>{{name}}</span>",
-    "description": "Full Stack Developer at the beginning of my career, focused on JavaScript, React, TypeScript, and PHP. Currently in my third year of Computer Science, I have skills in developing web applications, as well as knowledge of SQL databases. I am continuously interested in improving my skills, especially in JavaScript and C#, technologies I have been exploring to expand my technical repertoire.",
-    "passion": "Although I have initial experience, I already develop functional solutions and am constantly seeking new challenges to grow as a professional. With a strong desire to learn and contribute to innovative projects, I am ready to collaborate on development teams, bringing value with my technical knowledge and willingness to grow.",
-    "yearsExperience": "Year of <b>Experience</b>"
-    },
-    "menu": {
+    "description": "Full Stack Developer and Systems Programmer III, majoring in Computer Science. I build modern web applications using React, TypeScript, Node.js, .NET, and C#, along with PostgreSQL and Oracle Database. I also work with Kubernetes solution architecture, Pipeline as Code, Infrastructure as Code (IaC), and LLM Engineering.",
+    "passion": "Focused on clean code, security, scalability, and great user experience, I apply agile methodologies such as Scrum and Kanban to deliver efficient solutions aligned with real project and client needs.",
+    "yearsExperience": "Years of <b>Experience</b>"
+  },
+  "menu": {
     "name": "Maicon Tomasi",
     "phone": "(66) 99698-9912",
     "home": "Home",
@@ -31,60 +31,62 @@
     "resume": "Resume",
     "portfolio": "Projects",
     "contact": "Contact"
+  },
+  "oQueFaco": {
+    "titulo": "What I Do?",
+    "subtitulo": "How I can help your next project",
+    "frontEnd": {
+      "titulo": "Front-End",
+      "texto": "Development of interactive and responsive interfaces using industry best practices."
     },
-    "oQueFaco": {
-        "titulo": "What I Do?",
-        "subtitulo": "How I can help your next project",
-        "frontEnd": {
-            "titulo": "Front-End",
-            "texto": "Development of interactive and responsive interfaces using industry best practices."
-        },
-        "backEnd": {
-            "titulo": "Back-End",
-            "texto": "Building APIs and business logic for robust solutions."
-        },
-        "bancoDeDados": {
-            "titulo": "Database",
-            "texto": "Managing and designing efficient databases."
-        },
-        "fullStack": {
-            "titulo": "Full Stack",
-            "texto": "Complete integration of front-end and back-end in scalable systems."
-        },
-        "mobile": {
-            "titulo": "Mobile Development",
-            "texto": "Responsive and optimized applications for different devices."
-        },
-        "api": {
-            "titulo": "APIs",
-            "texto": "Development and integration of modern, scalable APIs."
-        }
+    "backEnd": {
+      "titulo": "Back-End",
+      "texto": "Building APIs and business logic for robust solutions."
     },
-    "curriculo": {
-        "Resume": "Resume",
-        "Titulo": "A Summary of My Resume",
-        "MyEducation": "My Education",
-        "BachelorComputer": "Bachelor in Computer Science",
-        "IT technician": "IT technician",
-        "MyExperience": "My Experience",
-        "TraineeDeveloper": "Trainee Developer",
-        "JúniorDeveloper": "Junior Developer",
-        "JúniorDeveloperDotNet": "Junior Full Stack .NET Developer",
-        "DownloadCV": "Download CV",
-        "DescricaoFaculdade": "The Computer Science course provides a comprehensive foundation in the principles of computing, programming, and network management. Students gain practical experience with software development, hardware troubleshooting, database management, and IT support. ",
-        "DescricaoTecnico": "The Information Technology Technician course is designed to equip students with essential skills in computer hardware, software, and network systems.Through hands-on training, students learn to troubleshoot and repair computers, install and configure operating systems, and manage networks. The course covers areas such as cybersecurity, database management, and IT support, providing a solid foundation for students.",
-        "DescricaoTrainee": "Currently working as a trainee developer, I am responsible for building applications and software using PHP, C#, and JavaScript. I have experience in data manipulation and integration, as well as using tools like PHPMyAdmin for database management and administration. ",
-        "DescricaoJunior": "At SBR Prime, I gained diverse experience in technical support, web design, and junior development, including customer support, manual testing, automated testing with Cypress, and developing new systems and websites using JavaScript and React. I contributed to ensuring product quality and aligning solutions with client needs.",
-        "DescricaoJuniorEiSolucoes": "Currently working as a junior developer at Ei Soluções Inteligentes, responsible for developing systems in maintenance, using the following technologies: React, TypeScript, shadcn/ui (Front-end), .NET, C#, WebForms, Oracle, Docker, PostgreSQL (Back-end), PlayWright (Tests) and Automation with pipelines in Yaml \n\n In this position, I have the opportunity to apply my knowledge in web development, contributing to the creation of efficient and scalable solutions."
+    "bancoDeDados": {
+      "titulo": "Database",
+      "texto": "Managing and designing efficient databases."
     },
-    "Projetos":{
-        "titulo": "Projects",
-        "subtitulo": "Some of my recent projects",
-        "categoria": "category",
-        "descricaoPortfolio": "This project is a personal portfolio built with React JS, HTML, CSS, JavaScript, and Styled-Components, aimed at showcasing my skills and knowledge as a front-end developer. In addition to displaying my resume, the site highlights my design and development skills, offering responsive navigation and a clear presentation of my projects, experiences, and abilities. Repositório do GitHub https://github.com/Maicon-Tomasi/Portfolio",
-        "descricaoDesafioAlura": "The React Challenge - Alura was developed to enhance my skills in React.js, using functional components, states, effects, and custom hooks. The project was built with React.js to create dynamic and reusable interfaces, Vite for a fast and efficient development environment, Styled Components to style the application directly with JavaScript, providing easier maintenance and dynamic styles, and Antd to implement ready-to-use interface components, following the design guidelines of Ant Design. Repositório GitHub https://github.com/Maicon-Tomasi/DesafiosAlura/tree/main/challenge1",
-        "descricaoSistePsicologa": "This website was developed to present a psychologist’s services in a clear, welcoming, and professional way. I used React with TypeScript to build a modern, scalable application with reusable components and easy maintenance. The design is fully responsive, adapting well to various devices, and was created to convey trust and empathy to visitors. Additionally, the site offers smooth navigation and optimized structure for performance and usability",
-        "descricaoSistemaPsicologa": "Technologies: React + TypeScript + shadcn/ui (Front-end) | .NET API with MVC + DAL + Migrations (Back-end) | PostgreSQL \n\n This project is a complete scheduling system, developed to provide a smooth, modern, and professional experience. The front-end was built with React and TypeScript, using the shadcn/ui library to create accessible, responsive interfaces with excellent usability. \n\n The back-end was developed in .NET, structured with the MVC pattern, data access layer (DAL), and version control with Migrations. The database used is PostgreSQL. \n\n The system allows for patient/client registration, appointment scheduling, and management of consultations. It is prepared for future expansion, including the implementation of a financial module that will allow control of received amounts, payments, and reports."
+    "fullStack": {
+      "titulo": "Full Stack",
+      "texto": "Complete integration of front-end and back-end in scalable systems."
+    },
+    "mobile": {
+      "titulo": "Mobile Development",
+      "texto": "Responsive and optimized applications for different devices."
+    },
+    "api": {
+      "titulo": "APIs",
+      "texto": "Development and integration of modern, scalable APIs."
     }
+  },
+  "curriculo": {
+    "Resume": "Resume",
+    "Titulo": "A Summary of My Resume",
+    "MyEducation": "My Education",
+    "MySkills": "My Skills",
+    "BachelorComputer": "Bachelor in Computer Science",
+    "IT technician": "IT Technician",
+    "MyExperience": "My Experience",
+    "TraineeDeveloper": "Full Stack Trainee Developer",
+    "JúniorDeveloper": "Technical Support / Junior Developer",
+    "JúniorDeveloperDotNet": "Systems Programmer III",
+    "DownloadCV": "Download CV",
+    "DescricaoFaculdade": "Pursuing a Bachelor's degree in Computer Science at Uniderp. The program provides a solid foundation in algorithms, software engineering, systems architecture, databases, networking, and software development.",
+    "DescricaoTecnico": "Technical degree from IFMT covering Computer Hardware Maintenance, Web Programming, Information Security, Operating Systems, Computer Networks, Information Systems, Databases, Java Programming, and Computing Fundamentals.",
+    "DescricaoTrainee": "Worked on web application development using HTML, CSS, JavaScript, Node.js, PHP with Adianti Framework, and .NET, delivering efficient solutions aligned with project needs. Applied Scrum for task management and worked on database modeling, programming, and integration.",
+    "DescricaoJunior": "Worked on a team responsible for customer support, running manual and automated tests (with Cypress) to ensure software quality, designing interfaces for systems and websites, and building web applications.",
+    "DescricaoJuniorEiSolucoes": "Working on web application development using HTML, CSS, JavaScript, TypeScript, Node.js, .NET, Pipeline as Code, Infrastructure as Code (IaC), PostgreSQL, Oracle Database, Kubernetes solution architecture, and LLM Engineering, delivering efficient and scalable solutions using Scrum and Kanban."
+  },
+  "Projetos": {
+    "titulo": "Projects",
+    "subtitulo": "Some of my recent projects",
+    "categoria": "category",
+    "acessarProjeto": "Visit Project",
+    "descricaoHarmonPsi": "HarmonPsi — SaaS for Psychologists\n\nCloud SaaS platform designed to assist psychologists and clinics in their daily workflow by automating routine tasks and using AI to support clinical sessions. Built with a strong focus on ease of use and patient data protection through encryption.\n\nKey features: Digital clinical records, smart scheduling, patient management, AI-assisted therapeutic goal tracking, financial module, Role-Based Access Control (Psychologist, Secretary, Manager), and multilingual support (PT-BR, EN, ES).",
+    "descricaoPortfolio": "This project is a personal portfolio built with React JS, HTML, CSS, JavaScript, and Styled-Components to showcase my skills and experience as a developer. In addition to displaying my resume, the site offers responsive navigation and a clear presentation of my projects, experiences, and abilities. GitHub Repository: https://github.com/Maicon-Tomasi/Portfolio",
+    "descricaoDesafioAlura": "The React Challenge - Alura was developed to sharpen my React.js skills using functional components, state, effects, and custom hooks. Built with React.js, Vite, Styled Components, and Ant Design. GitHub Repository: https://github.com/Maicon-Tomasi/DesafiosAlura/tree/main/challenge1",
+    "descricaoSistePsicologa": "This website was developed to present a psychologist's services in a clear, welcoming, and professional way. Built with React and TypeScript using reusable components, responsive design, and smooth navigation focused on performance and usability.",
+    "descricaoSistemaPsicologa": "Technologies: React + TypeScript + shadcn/ui (Front-end) | .NET API with MVC + DAL + Migrations (Back-end) | PostgreSQL.\n\nA complete scheduling system built to deliver a smooth, modern, and professional experience. The front-end uses React, TypeScript, and shadcn/ui, while the back-end is built in .NET with MVC, Data Access Layer (DAL), Migrations, and PostgreSQL.\n\nSupports patient/client registration, appointment scheduling, and consultation management."
   }
-  
+}

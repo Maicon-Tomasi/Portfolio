@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import styled from "styled-components";
 
@@ -13,6 +13,7 @@ const DivBoxProjeto = styled.div`
      img {
           width: 100%;
           height: 100%;
+          object-fit: cover;
      }
 
      &:hover div {
@@ -45,12 +46,21 @@ const DivOverlayProjeto = styled.div`
      transition: opacity 0.5s ease;
      color: #fff;
      cursor: pointer;
+     padding: 20px;
+     text-align: center;
 `;
 
 const SpanNomeCategoria = styled.span`
-     font-size: 40px;
+     font-size: 36px;
      font-weight: 900;
-     margin: 30px 0;
+     margin: 20px 0 10px;
+`;
+
+const SpanTituloProjeto = styled.span`
+     font-size: 20px;
+     font-weight: 600;
+     color: aqua;
+     margin-bottom: 8px;
 `;
 
 const FullscreenModal = styled.div`
@@ -66,7 +76,9 @@ const FullscreenModal = styled.div`
      justify-content: center;
      flex-direction: column;
      color: white;
-
+     padding: 20px;
+     overflow-y: auto;
+     box-sizing: border-box;
 `;
 
 const ModalContent = styled.div`
@@ -75,31 +87,27 @@ const ModalContent = styled.div`
      display: flex;
      flex-direction: column;
      align-items: center;
+     gap: 24px;
 `;
 
-const VideoArea = styled.div`
+const MediaArea = styled.div`
      width: 100%;
-     max-height: 400px;
-     margin-bottom: 80px;
+     max-height: 420px;
      text-align: center;
-     video {
+
+     video, img {
           width: 100%;
-          height: auto;
+          max-height: 420px;
+          object-fit: contain;
           border-radius: 8px;
      }
 
-     @media (max-width: 1000px){
+     @media (max-width: 1000px) {
           max-width: 700px;
      }
 
-     @media (max-width: 500px){
-          margin-bottom: 20px;
-          max-width: 500px;
-     }
-
-     @media (max-width: 400px){
-          margin-bottom: 20px;
-          max-width: 350px;
+     @media (max-width: 500px) {
+          max-width: 100%;
      }
 `;
 
@@ -109,14 +117,26 @@ const DescriptionArea = styled.div`
      background-color: rgba(255, 255, 255, 0.1);
      border-radius: 8px;
      text-align: center;
+     box-sizing: border-box;
 
-     @media (max-width: 1000px){
-          padding: 10px;
+     @media (max-width: 1000px) {
+          padding: 14px;
      }
+`;
 
-     @media (max-width: 500px){
-          margin-top: 40px;
-          max-width: 300px;
+const ProjectLinkButton = styled.a`
+     display: inline-block;
+     margin-top: 16px;
+     padding: 10px 24px;
+     background-color: aqua;
+     color: #111418;
+     font-weight: 700;
+     text-decoration: none;
+     border-radius: 6px;
+     transition: opacity 0.2s ease;
+
+     &:hover {
+          opacity: 0.85;
      }
 `;
 
@@ -133,12 +153,25 @@ const CloseButton = styled.button`
      z-index: 10000;
 `;
 
-const BoxProjetos = ({ icone, img, nomeCategoria, video, descricao, tecnologias }) => {
+const BoxProjetos = ({ icone, img, nomeCategoria, titulo, video, descricao, tecnologias, link }) => {
      const [openModal, setOpenModal] = useState(false);
      const { t } = useTranslation();
 
+     useEffect(() => {
+          if (!openModal) return;
+
+          const handleKeyDown = (event) => {
+               if (event.key === "Escape") {
+                    setOpenModal(false);
+               }
+          };
+
+          window.addEventListener("keydown", handleKeyDown);
+          return () => window.removeEventListener("keydown", handleKeyDown);
+     }, [openModal]);
+
      const handleModalClick = () => {
-          setOpenModal(!openModal);
+          setOpenModal((prev) => !prev);
      };
 
      return (
@@ -147,28 +180,43 @@ const BoxProjetos = ({ icone, img, nomeCategoria, video, descricao, tecnologias 
                     <DivOverlayProjeto onClick={handleModalClick}>
                          {icone}
                          <SpanNomeCategoria>{nomeCategoria}</SpanNomeCategoria>
-                         <span style={{ fontSize: '20px' }}>{t("Projetos.categoria")}</span>
+                         {titulo && <SpanTituloProjeto>{titulo}</SpanTituloProjeto>}
+                         <span style={{ fontSize: '18px' }}>{t("Projetos.categoria")}</span>
                     </DivOverlayProjeto>
-                    <img src={img} alt="" />
+                    <img src={img} alt={titulo || nomeCategoria} />
                </DivBoxProjeto>
 
                {openModal && (
-                    <FullscreenModal>
-                         <CloseButton onClick={handleModalClick}>&times;</CloseButton>
-                         <ModalContent>
-                              <VideoArea>
-                                   <video controls src={video}></video>
-                              </VideoArea>
+                    <FullscreenModal onClick={handleModalClick}>
+                         <CloseButton onClick={handleModalClick} aria-label="Fechar modal">&times;</CloseButton>
+                         <ModalContent onClick={(e) => e.stopPropagation()}>
+                              <MediaArea>
+                                   {video ? (
+                                        <video controls src={video}></video>
+                                   ) : (
+                                        <img src={img} alt={titulo || nomeCategoria} />
+                                   )}
+                              </MediaArea>
                               <DescriptionArea>
-                                   <p style={{ whiteSpace: 'pre-line' }}>
+                                   <p style={{ whiteSpace: 'pre-line', margin: 0 }}>
                                         {descricao}
                                    </p>
-                                   <div style={{ display: 'flex', justifyContent: 'space-between'}}>
-                                   {tecnologias && Array.isArray(tecnologias) && tecnologias.map((icon, index) => (
-                                        <span key={index}>{icon}</span>
-                                   ))}
-                                   </div>
-                                   
+                                   {link && (
+                                        <ProjectLinkButton
+                                             href={link}
+                                             target="_blank"
+                                             rel="noopener noreferrer"
+                                        >
+                                             {t("Projetos.acessarProjeto")}
+                                        </ProjectLinkButton>
+                                   )}
+                                   {tecnologias && Array.isArray(tecnologias) && (
+                                        <div style={{ display: 'flex', justifyContent: 'space-between', marginTop: '12px' }}>
+                                             {tecnologias.map((icon, index) => (
+                                                  <span key={index}>{icon}</span>
+                                             ))}
+                                        </div>
+                                   )}
                               </DescriptionArea>
                          </ModalContent>
                     </FullscreenModal>

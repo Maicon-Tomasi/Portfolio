@@ -1,8 +1,8 @@
-  {
-    "developer": "OI, EU SOU UM DESENVOLVEDOR",
-    "location": "Base em Campo Grande - MS, Brasil",
-    "button": "Veja Meus Trabalhos",
-    "informacoes": {
+{
+  "developer": "OI, EU SOU UM DESENVOLVEDOR",
+  "location": "Base em Campo Grande - MS, Brasil",
+  "button": "Veja Meus Trabalhos",
+  "informacoes": {
     "name": "Nome:",
     "email": "Email:",
     "birthdate": "Data de nascimento:",
@@ -18,74 +18,75 @@
     "title": "Sobre Mim",
     "subtitle": "Saiba mais sobre mim",
     "introduction": "Oi, eu sou o <span>{{name}}</span>",
-    "description": "Desenvolvedor Full Stack em início de carreira, com foco em JavaScript, React, TypeScript e PHP. Atualmente cursando o terceiro ano de Ciência da Computação, possuo habilidades em desenvolvimento de aplicações web, além de conhecimentos em banco de dados SQL. Tenho interesse contínuo em aprimorar minhas habilidades, especialmente em JavaScript e C#, tecnologias que venho explorando para expandir meu repertório técnico.",
-    "passion": "Embora tenha experiência inicial, já desenvolvo soluções funcionais e estou em constante busca por novos desafios para evoluir como profissional. Com um forte desejo de aprender e contribuir em projetos inovadores, estou preparado para colaborar em equipes de desenvolvimento, trazendo valor com meu conhecimento técnico e vontade de crescer.",
-    "yearsExperience": "Ano de <b>Experiência</b>"
+    "description": "Desenvolvedor Full Stack e Programador de Sistemas III, graduando em Ciência da Computação. Atuo no desenvolvimento de aplicações web modernas utilizando React, TypeScript, Node.js, .NET e C#, além de bancos de dados PostgreSQL e Oracle Database. Também trabalho com arquitetura de soluções em Kubernetes, Pipeline as Code, Infraestrutura como Código (IaC) e Engenharia de LLM.",
+    "passion": "Com foco em código limpo, segurança, escalabilidade e boa experiência de uso, aplico metodologias ágeis como Scrum e Kanban para entregar soluções eficientes e alinhadas às necessidades reais dos projetos e clientes.",
+    "yearsExperience": "Anos de <b>Experiência</b>"
   },
   "menu": {
     "name": "Maicon Tomasi",
     "phone": "(66) 99698-9912",
-    "home": "Ínicio",
+    "home": "Início",
     "aboutMe": "Sobre Mim",
     "whatIDo": "O que faço",
-    "resume": "Curriculo",
+    "resume": "Currículo",
     "portfolio": "Projetos",
     "contact": "Contato"
   },
   "oQueFaco": {
-        "titulo": "O Que Eu Faço?",
-        "subtitulo": "Como posso ajudar no seu próximo projeto",
-        "frontEnd": {
-            "titulo": "Front-End",
-            "texto": "Desenvolvimento de interfaces interativas e responsivas, usando as melhores práticas do mercado."
-        },
-        "backEnd": {
-            "titulo": "Back-End",
-            "texto": "Construção de APIs e lógica de negócios para soluções robustas."
-        },
-        "bancoDeDados": {
-            "titulo": "Banco de Dados",
-            "texto": "Gerenciamento e design de bancos de dados eficientes."
-        },
-        "fullStack": {
-            "titulo": "Full Stack",
-            "texto": "Integração completa de front-end e back-end em sistemas escaláveis."
-        },
-        "mobile": {
-            "titulo": "Desenvolvimento Mobile",
-            "texto": "Aplicativos responsivos e otimizados para diferentes dispositivos."
-        },
-        "api": {
-            "titulo": "APIs",
-            "texto": "Desenvolvimento e integração de APIs modernas e escaláveis."
-        }
+    "titulo": "O Que Eu Faço?",
+    "subtitulo": "Como posso ajudar no seu próximo projeto",
+    "frontEnd": {
+      "titulo": "Front-End",
+      "texto": "Desenvolvimento de interfaces interativas e responsivas, usando as melhores práticas do mercado."
     },
-    "curriculo": {
-      "Resume": "Currículo",
-      "Titulo": "Um Resumo do Meu Currículo",
-      "MyEducation": "Minha Educação",
-      "BachelorComputer": "Bacharelado em Ciência da Computação",
-      "IT technician": "Técnico em Informática",
-      "MyExperience": "Minha Experiência",
-      "TraineeDeveloper": "Desenvolvedor Trainee",
-      "JúniorDeveloper": "Desenvolvedor Júnior",
-      "JúniorDeveloperDotNet": "Desenvolvedor Júnior Full Stack .NET",
-      "DownloadCV": "Baixar CV",
-      "DescricaoFaculdade": "O curso de Ciência da Computação oferece uma base abrangente nos princípios de computação, programação e gestão de redes. Os alunos adquirem experiência prática em desenvolvimento de software, resolução de problemas de hardware, gestão de bancos de dados e suporte de TI.",
-      "DescricaoTecnico": "O curso de Técnico em Tecnologia da Informação é projetado para capacitar os alunos com habilidades essenciais em hardware de computador, software e sistemas de redes. Através de treinamento prático, os alunos aprendem a solucionar problemas e reparar computadores, instalar e configurar sistemas operacionais, e gerenciar redes. O curso abrange áreas como segurança cibernética, gestão de bancos de dados e suporte de TI, proporcionando uma base sólida para os alunos.",
-      "DescricaoTrainee": "Atualmente atuando como desenvolvedor trainee, sou responsável pela construção de aplicativos e softwares utilizando as linguagens PHP, C# e JavaScript. Tenho experiência em manipulação e integração com bancos de dados, além de utilizar ferramentas como o PHPMyAdmin para gerenciamento e administração de dados. ",
-      "DescricaoJunior": "Na SBR Prime, adquiri uma experiência diversificada em suporte técnico, design de sites e desenvolvimento júnior, incluindo atendimento ao cliente, testes manuais, testes automatizados com Cypress e desenvolvimento de novos sistemas e sites utilizando JavaScript e React. Contribuí para garantir a qualidade do produto e alinhar as soluções com as necessidades dos clientes.",
-      "DescricaoJuniorEiSolucoes": "Atualmente atuando como desenvolvedor júnior na Ei soluções Inteligentes, responsável pelo desenvolvimento de sistemas em manutenções, utilizando as seguintes tecnologias: React, TypeScript, shadcn/ui (Front-end), .NET, C#, WebForms, Oracle, Docker, PostgreSQL (Back-end), PlayWright (Testes) e Automatização com pipelines em Yaml \n\n Neste cargo, tenho a oportunidade de aplicar meus conhecimentos em desenvolvimento web, contribuindo para a criação de soluções eficientes e escaláveis."
+    "backEnd": {
+      "titulo": "Back-End",
+      "texto": "Construção de APIs e lógica de negócios para soluções robustas."
     },
-    "Projetos":{
-        "titulo": "Projetos",
-        "subtitulo": "Alguns dos meus projetos",
-        "categoria": "categoria",
-        "descricaoPortfolio": "Este projeto é um portfólio pessoal desenvolvido com React JS, HTML, CSS, JavaScript e Styled-Components, com o objetivo de exibir minhas habilidades e conhecimentos como desenvolvedor front-end. Além de apresentar meu currículo, o site destaca minhas competências em design e desenvolvimento, oferecendo uma navegação responsiva e uma apresentação clara dos meus projetos, experiências e habilidades. Repositório do GitHub https://github.com/Maicon-Tomasi/Portfolio",
-        "descricaoDesafioAlura": "O Desafio React - Alura foi desenvolvido para aprimorar meus conhecimentos em React.js, utilizando componentes funcionais, estados, efeitos e hooks personalizados. O projeto foi construído com React.js para criar interfaces dinâmicas e reutilizáveis, Vite para um ambiente de desenvolvimento rápido e eficiente, Styled Components para estilizar a aplicação diretamente com JavaScript, proporcionando uma manutenção facilitada e estilos dinâmicos, e Antd para implementar componentes de interface prontos para uso, seguindo as diretrizes de design do Ant Design. Repositório GitHub https://github.com/Maicon-Tomasi/DesafiosAlura/tree/main/challenge1",
-        "descricaoSistePsicologa": "Este site foi desenvolvido para apresentar os serviços de uma psicóloga de forma clara, acolhedora e profissional. Utilizei React com TypeScript para criar uma aplicação moderna, com componentes reutilizáveis, fácil manutenção e escalabilidade. O design é totalmente responsivo, adaptando-se bem a diferentes dispositivos, e foi pensado para transmitir confiança e empatia ao visitante. Além disso, o site possui navegação fluida e estrutura otimizada para boa performance e usabilidade.",
-        "descricaoSistemaPsicologa": "Tecnologias: React + TypeScript + shadcn/ui (Front-end) | .NET API com MVC + DAL + Migrations (Back-end) | PostgreSQL. \n\n Este projeto é um sistema completo de agendamentos, desenvolvido para oferecer uma experiência fluida, moderna e profissional. O front-end foi construído com React e TypeScript, utilizando a biblioteca shadcn/ui para criação de interfaces acessíveis, responsivas e com excelente usabilidade. \n\n O back-end foi desenvolvido em .NET, estruturado com o padrão MVC, camada de acesso a dados (DAL) e controle de versões com Migrations. O banco de dados utilizado é o PostgreSQL. \n\n O sistema permite o registro de pacientes/clientes, agendamento de horários e gestão de atendimentos. Está preparado para expansão futura, incluindo a implementação de um módulo financeiro que permitirá o controle de valores recebidos, pagamentos e relatórios."
+    "bancoDeDados": {
+      "titulo": "Banco de Dados",
+      "texto": "Gerenciamento e design de bancos de dados eficientes."
+    },
+    "fullStack": {
+      "titulo": "Full Stack",
+      "texto": "Integração completa de front-end e back-end em sistemas escaláveis."
+    },
+    "mobile": {
+      "titulo": "Desenvolvimento Mobile",
+      "texto": "Aplicativos responsivos e otimizados para diferentes dispositivos."
+    },
+    "api": {
+      "titulo": "APIs",
+      "texto": "Desenvolvimento e integração de APIs modernas e escaláveis."
     }
-
+  },
+  "curriculo": {
+    "Resume": "Currículo",
+    "Titulo": "Um Resumo do Meu Currículo",
+    "MyEducation": "Minha Educação",
+    "MySkills": "Minhas Habilidades",
+    "BachelorComputer": "Bacharelado em Ciência da Computação",
+    "IT technician": "Técnico em Informática",
+    "MyExperience": "Minha Experiência",
+    "TraineeDeveloper": "Desenvolvedor Full Stack Trainee",
+    "JúniorDeveloper": "Suporte Técnico / Dev Júnior",
+    "JúniorDeveloperDotNet": "Programador de Sistemas III",
+    "DownloadCV": "Baixar CV",
+    "DescricaoFaculdade": "Graduando em Ciência da Computação pela Uniderp. O curso oferece uma base abrangente em algoritmos, engenharia de software, arquitetura de sistemas, banco de dados, redes e desenvolvimento de soluções computacionais.",
+    "DescricaoTecnico": "Formação técnica pelo IFMT abrangendo Montagem e Manutenção de Computadores, Programação Web, Segurança da Informação, Sistemas Operacionais, Redes de Computadores, Sistemas de Informação, Banco de Dados, Programação em Java e Fundamentos da Computação.",
+    "DescricaoTrainee": "Atuei no desenvolvimento de aplicações web utilizando HTML, CSS, JavaScript, Node.js, PHP com Adianti Framework e .NET, criando soluções eficientes e alinhadas às necessidades dos projetos. Apliquei o método Scrum na organização de tarefas e atuei na modelagem, programação e integração de bancos de dados.",
+    "DescricaoJunior": "Atuei em uma equipe responsável pelo suporte ao cliente, realizando testes em aplicativos e sistemas para garantir a qualidade, desenvolvendo design para sistemas e sites, criando websites e desenvolvendo testes automatizados com ferramentas como Cypress.",
+    "DescricaoJuniorEiSolucoes": "Atuo no desenvolvimento de aplicações web utilizando HTML, CSS, JavaScript, TypeScript, Node.js, .NET, Pipeline as Code, Infraestrutura como Código (IaC), PostgreSQL, Oracle Database, Arquitetura de soluções Kubernetes e Engenharia de LLM, criando soluções eficientes e escaláveis com metodologias Scrum e Kanban."
+  },
+  "Projetos": {
+    "titulo": "Projetos",
+    "subtitulo": "Alguns dos meus projetos",
+    "categoria": "categoria",
+    "acessarProjeto": "Acessar Projeto",
+    "descricaoHarmonPsi": "HarmonPsi — SaaS para Psicólogos\n\nPlataforma SaaS desenvolvida para auxiliar psicólogos e clínicas no dia a dia, automatizando tarefas operacionais e utilizando IA como apoio nas consultas. Projetada com foco em facilidade de uso e proteção dos dados dos pacientes com criptografia.\n\nPrincipais recursos: Prontuário clínico digital, agenda inteligente, gestão de pacientes, evolução por objetivos terapêuticos com IA, módulo financeiro, controle de acesso por perfil (Psicólogo, Secretária e Gestor) e suporte multilíngue (PT-BR, EN e ES).",
+    "descricaoPortfolio": "Este projeto é um portfólio pessoal desenvolvido com React JS, HTML, CSS, JavaScript e Styled-Components, com o objetivo de exibir minhas habilidades e conhecimentos como desenvolvedor. Além de apresentar meu currículo, o site destaca minhas competências em design e desenvolvimento, oferecendo navegação responsiva e apresentação clara dos meus projetos, experiências e habilidades. Repositório do GitHub: https://github.com/Maicon-Tomasi/Portfolio",
+    "descricaoDesafioAlura": "O Desafio React - Alura foi desenvolvido para aprimorar meus conhecimentos em React.js, utilizando componentes funcionais, estados, efeitos e hooks personalizados. O projeto foi construído com React.js para criar interfaces dinâmicas e reutilizáveis, Vite para um ambiente de desenvolvimento rápido e eficiente, Styled Components para estilização dinâmica e Antd para componentes de interface. Repositório GitHub: https://github.com/Maicon-Tomasi/DesafiosAlura/tree/main/challenge1",
+    "descricaoSistePsicologa": "Este site foi desenvolvido para apresentar os serviços de uma psicóloga de forma clara, acolhedora e profissional. Utilizei React com TypeScript para criar uma aplicação moderna, com componentes reutilizáveis, fácil manutenção e escalabilidade. O design é totalmente responsivo, adaptando-se bem a diferentes dispositivos, e foi pensado para transmitir confiança e empatia ao visitante.",
+    "descricaoSistemaPsicologa": "Tecnologias: React + TypeScript + shadcn/ui (Front-end) | .NET API com MVC + DAL + Migrations (Back-end) | PostgreSQL.\n\nEste projeto é um sistema completo de agendamentos, desenvolvido para oferecer uma experiência fluida, moderna e profissional. O front-end foi construído com React e TypeScript utilizando shadcn/ui, e o back-end em .NET com padrão MVC, camada de acesso a dados (DAL), Migrations e PostgreSQL.\n\nPermite o registro de pacientes/clientes, agendamento de horários e gestão de atendimentos."
   }
-  
+}
