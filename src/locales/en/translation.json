@@ -18,8 +18,8 @@
     "title": "About Me",
     "subtitle": "Know more about me",
     "introduction": "Hi, I'm <span>{{name}}</span>",
-    "description": "Full Stack Developer and Systems Programmer III, majoring in Computer Science. I build modern web applications using React, TypeScript, Node.js, .NET, and C#, along with PostgreSQL and Oracle Database. I also work with Kubernetes solution architecture, Pipeline as Code, Infrastructure as Code (IaC), and LLM Engineering.",
-    "passion": "Focused on clean code, security, scalability, and great user experience, I apply agile methodologies such as Scrum and Kanban to deliver efficient solutions aligned with real project and client needs.",
+    "description": "Full Stack Developer and 4th-year Computer Science student working on end-to-end web application development. Experienced in building and maintaining systems using C# (.NET 8 and WebForms), Node.js (NestJS), React, and TypeScript.",
+    "passion": "I go beyond writing code, ensuring delivery quality and scalability through automated testing (Playwright), containerization (Docker), infrastructure (Linux/Windows), and CI/CD pipelines. I work guided by agile methodologies to deliver efficient, high-impact solutions.",
     "yearsExperience": "Years of <b>Experience</b>"
   },
   "menu": {
@@ -68,6 +68,7 @@
     "BachelorComputer": "Bachelor in Computer Science",
     "IT technician": "IT Technician",
     "MyExperience": "My Experience",
+    "Present": "Present",
     "TraineeDeveloper": "Full Stack Trainee Developer",
     "JúniorDeveloper": "Technical Support / Junior Developer",
     "JúniorDeveloperDotNet": "Systems Programmer III",

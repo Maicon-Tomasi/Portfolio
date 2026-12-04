@@ -90,7 +90,7 @@ const Curriculo = () => {
                     <div data-aos="fade-left">
                          <h2>{t("curriculo.MyExperience")}</h2>
                          <CardsCurriculo>
-                              <BoxInformacoes data-aos="fade-left" title={t("curriculo.JúniorDeveloperDotNet")} subtitle="Ei Soluções Inteligentes, Campo Grande - MS / 02/2025 - Atual">
+                              <BoxInformacoes data-aos="fade-left" title={t("curriculo.JúniorDeveloperDotNet")} subtitle={`Ei Soluções Inteligentes, Campo Grande - MS / 02/2025 - ${t("curriculo.Present")}`}>
                                    {t("curriculo.DescricaoJuniorEiSolucoes")}
                               </BoxInformacoes>
                               

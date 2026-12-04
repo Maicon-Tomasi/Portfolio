@@ -18,8 +18,8 @@
     "title": "Sobre Mim",
     "subtitle": "Saiba mais sobre mim",
     "introduction": "Oi, eu sou o <span>{{name}}</span>",
-    "description": "Desenvolvedor Full Stack e Programador de Sistemas III, graduando em Ciência da Computação. Atuo no desenvolvimento de aplicações web modernas utilizando React, TypeScript, Node.js, .NET e C#, além de bancos de dados PostgreSQL e Oracle Database. Também trabalho com arquitetura de soluções em Kubernetes, Pipeline as Code, Infraestrutura como Código (IaC) e Engenharia de LLM.",
-    "passion": "Com foco em código limpo, segurança, escalabilidade e boa experiência de uso, aplico metodologias ágeis como Scrum e Kanban para entregar soluções eficientes e alinhadas às necessidades reais dos projetos e clientes.",
+    "description": "Desenvolvedor Full Stack e estudante do 4º ano de Ciência da Computação, atuando no desenvolvimento de ponta a ponta de aplicações web. Tenho experiência na criação e manutenção de sistemas utilizando C# (.NET 8 e WebForms), Node.js (NestJS), React e TypeScript.",
+    "passion": "Vou além da escrita de código, garantindo a qualidade e a escalabilidade das entregas através de testes automatizados (Playwright), conteinerização (Docker), infraestrutura (Linux/Windows) e pipelines de CI/CD. Trabalho guiado por metodologias ágeis para entregar soluções eficientes e de alto impacto.",
     "yearsExperience": "Anos de <b>Experiência</b>"
   },
   "menu": {
@@ -68,6 +68,7 @@
     "BachelorComputer": "Bacharelado em Ciência da Computação",
     "IT technician": "Técnico em Informática",
     "MyExperience": "Minha Experiência",
+    "Present": "Atual",
     "TraineeDeveloper": "Desenvolvedor Full Stack Trainee",
     "JúniorDeveloper": "Suporte Técnico / Dev Júnior",
     "JúniorDeveloperDotNet": "Programador de Sistemas III",
